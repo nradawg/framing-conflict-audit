@@ -1,0 +1,25 @@
+{
+  "name": "framing-conflict-audit",
+  "version": "0.1.0",
+  "description": "Adjudicates whether a received header block frames exactly one message, refusing any block that two conforming parsers could read differently.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nradawg/framing-conflict-audit.git"
+  },
+  "keywords": ["http", "headers", "framing", "content-length", "request-smuggling", "parser", "security"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "devDependencies": { "@types/node": "^26.1.2", "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
